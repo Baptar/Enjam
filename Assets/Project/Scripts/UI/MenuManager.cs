@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.InputSystem;
 using UnityEngine.Localization.Settings;
 using UnityEngine.UI;
 
@@ -14,6 +15,9 @@ public class MenuManager : MonoBehaviour
     [SerializeField] private GameObject sensibilityScrollbar;
     [SerializeField] private SettingsManager settingsManager;
     [SerializeField] private InputManager inputManager;
+    [SerializeField] private InputActionReference backAction;
+    [SerializeField] private GameObject backButton;
+    [SerializeField] private GameObject settingsButton;
     
     private PanelState panelState;
     
@@ -23,6 +27,8 @@ public class MenuManager : MonoBehaviour
     {
         SetPanel(PanelState.Main);
         inputManager.GameState = GameState.Menus;
+        
+        backAction.action.Enable();
     }
     
     public static void ShowCanvasGroup(bool show, CanvasGroup canvasGroup)
@@ -41,5 +47,26 @@ public class MenuManager : MonoBehaviour
         settingsManager.ResetAllScrollbarButtons();
 
         panelState = state;
+    }
+    
+    private void Update()
+    {
+        if (backAction.action.WasPerformedThisFrame() && PanelState == PanelState.SettingsMain)
+        {
+            Debug.Log("BACK BUTTON");
+            if (InputManager.Instance.GetSelected() != backButton )
+            {
+                InputManager.Instance.SetSelected(backButton);
+                settingsManager.ResetAllScrollbarButtons();
+                FMODUnity.RuntimeManager.PlayOneShot("event:/UI/UI_Back");
+            }
+            else
+            {
+                FMODUnity.RuntimeManager.PlayOneShot("event:/UI/UI_Back");
+                settingsManager.ResetAllScrollbarButtons();
+                SetPanel(PanelState.Main);
+                InputManager.Instance.SetSelected(settingsButton);
+            }
+        }
     }
 }

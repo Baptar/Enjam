@@ -805,6 +805,10 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 6796087276011214711, guid: e20955626ca12324eafa1a65a5068f9d, type: 3}
+      propertyPath: backAction
+      value: 
+      objectReference: {fileID: 1139236909636714382, guid: b859ca4bea954ac489d0b46ee36f7c6b, type: 3}
     - target: {fileID: 6870787954158781129, guid: e20955626ca12324eafa1a65a5068f9d, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0

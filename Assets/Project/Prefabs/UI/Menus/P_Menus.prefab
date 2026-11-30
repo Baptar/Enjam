@@ -73,6 +73,9 @@ MonoBehaviour:
   sensibilityScrollbar: {fileID: 9118432941384694017}
   settingsManager: {fileID: 8021963460285345857}
   inputManager: {fileID: 8877788845031881187}
+  backAction: {fileID: 0}
+  backButton: {fileID: 3755240289035515059}
+  settingsButton: {fileID: 4666327555080684438}
 --- !u!1 &8260470857795167663
 GameObject:
   m_ObjectHideFlags: 0
@@ -1185,6 +1188,26 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8127053198988239790, guid: 5bb5efdb895dfc1478c4463157ee6129, type: 3}
       propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8343080482198720649, guid: 5bb5efdb895dfc1478c4463157ee6129, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8343080482198720649, guid: 5bb5efdb895dfc1478c4463157ee6129, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8343080482198720649, guid: 5bb5efdb895dfc1478c4463157ee6129, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8343080482198720649, guid: 5bb5efdb895dfc1478c4463157ee6129, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8343080482198720649, guid: 5bb5efdb895dfc1478c4463157ee6129, type: 3}
+      propertyPath: m_AnchoredPosition.y
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8405934478252550570, guid: 5bb5efdb895dfc1478c4463157ee6129, type: 3}

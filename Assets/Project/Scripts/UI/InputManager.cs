@@ -43,6 +43,11 @@ public class InputManager : MonoBehaviour
         if (EventSystem.current.currentSelectedGameObject != selected)
             EventSystem.current.SetSelectedGameObject(selected);
     }
+
+    public GameObject GetSelected()
+    {
+        return EventSystem.current.currentSelectedGameObject;
+    }
     
     void Update()
     {
