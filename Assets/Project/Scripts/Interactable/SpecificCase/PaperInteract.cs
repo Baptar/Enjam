@@ -106,6 +106,18 @@ public class PaperInteract : ObjectGrabbable
         //SetLayer(LayerMask.NameToLayer("Default"));
     }
 
+    [ContextMenu("MakePaperAppear")]
+    public void MakePaperAppear()
+    {
+        AudioSource audio = GetComponent<AudioSource>();
+        if (audio)
+        {
+            audio.PlayDelayed(0.5f);
+        }
+        
+        MakePaperAppear(Ease.InOutFlash);
+    }
+    
     public void MakePaperAppear(Ease easeLookAtPoint = Ease.InOutFlash)
     {
         gameObject.SetActive(true);

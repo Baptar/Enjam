@@ -34,7 +34,6 @@ public class UIManager : MonoBehaviour
         EnableCrosshair(false);
         yield return new WaitForSeconds(delayShowCrosshair);
         EnableCrosshair(true);
-        
     }
     
     public void EnableCrosshair(bool value) => crosshairImage.DOColor(value ? Color.white : Color.clear, 0.2f).SetEase(Ease.InOutFlash);
@@ -42,8 +41,7 @@ public class UIManager : MonoBehaviour
 
     public void SetCanvaTextInteract(string newText)
     {
-        interactionText.text = newText;
-        
+        if (interactionText) interactionText.text = newText;
     }
 
     public void FadeScreen(bool fadeOut, float duration)

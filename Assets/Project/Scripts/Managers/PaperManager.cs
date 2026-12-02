@@ -49,7 +49,6 @@ public class PaperManager : MonoBehaviour
    public void AppearPaperChillBeer() => paperChillBear.MakePaperAppear(easeLookAtPoint);
    public void AppearPaperUnderstandParc() => paperUnderstandParc.MakePaperAppear(easeLookAtPoint);
    public void AppearPaperParcFell() => paperYellAtParc.MakePaperAppear(easeLookAtPoint);
-   
 
    public void RemovePaper()
    {

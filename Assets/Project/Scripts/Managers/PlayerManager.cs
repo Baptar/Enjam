@@ -212,7 +212,7 @@ public class PlayerManager : MonoBehaviour
             // Check if it's an interactable element
             else if (!raycastHit.collider.TryGetComponent(out objectInteractable))
             {
-                MainManager.instance.UIManager.SetCanvaTextInteract("");
+                if (MainManager.instance.UIManager) MainManager.instance.UIManager.SetCanvaTextInteract("");
                 objectInteractable = null;
             }
 

@@ -57,6 +57,8 @@ public class LigthsManager : MonoBehaviour
 
     private void Awake()
     {
+        if (!startLightsOff) return;
+        
         foreach (var light in lights)
         {
             light.intensity = 0.0f;

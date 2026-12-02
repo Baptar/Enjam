@@ -27,6 +27,6 @@ public class MainManager : MonoBehaviour
     {
         if (instance == null) instance = this;
 
-        inputManager.GameState = GameState.Game;
+        if (inputManager) inputManager.GameState = GameState.Game;
     }
 }
